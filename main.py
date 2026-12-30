@@ -8,6 +8,8 @@ SENTENCE = (
 
 
 def main() -> None:
+    assert 1 <= len(SENTENCE) <= 280
+    assert SENTENCE.count(".") == 1 and SENTENCE.endswith(".")
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(SENTENCE)
